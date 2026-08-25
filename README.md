@@ -48,15 +48,16 @@
  █░░░░░░░░ ╠════════════════════════════════════════════════════════════════════════════════╣ ░░░░░░░░█
  █░░░░░░░░ ║  ▼ CURRENTLY BUILDING                                                          ║ ░░░░░░░░█
  █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
- █░░░░░░░░ ║  [VK3] ➜ Volumetric UI system for Compose                                     ║ ░░░░░░░░█
+ █░░░░░░░░ ║  [VK3] ➜ Volumetric UI & Hybrid Scene Composition system for Compose          ║ ░░░░░░░░█
  █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - A hybrid 2D/3D scene compositor for Android.                         ║ ░░░░░░░░█
  █░░░░░░░░ ║         - Full Native Kotlin                                                   ║ ░░░░░░░░█
- █░░░░░░░░ ║         - Custom Volumetric Rendering Engine                                   ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - Custom CPU-driven 3D volumetric renderer                             ║ ░░░░░░░░█
  █░░░░░░░░ ║         - Realtime Compose-to-Texture Pipeline                                 ║ ░░░░░░░░█
- █░░░░░░░░ ║         - Classic & Compose Texturing per Surface                              ║ ░░░░░░░░█
- █░░░░░░░░ ║         - OutScreen Compose Snapshot Pipeline                                  ║ ░░░░░░░░█
- █░░░░░░░░ ║         - Asynchronous Multi-Worker Scheduler                                  ║ ░░░░░░░░█
- █░░░░░░░░ ║         - Intelligent Texture Cache & Refresh Management                       ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - Per-Surface Classic Bitmap & Compose Texturing                       ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - OutScreen Compose Snapshot hack                                      ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - Asynchronous Multi-Worker Texture Scheduler                          ║ ░░░░░░░░█
+ █░░░░░░░░ ║         - Per-Texture Invalidation, Caching & Refresh Management               ║ ░░░░░░░░█
  █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
  █░░░░░░░░ ╠════════════════════════════════════════════════════════════════════════════════╣ ░░░░░░░░█
  █░░░░░░░░ ║  ■ CONTACT:                                                                    ║ ░░░░░░░░█
