@@ -50,6 +50,10 @@
  █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
  █░░░░░░░░ ║  [VK3] ➜ Volumetric UI & Hybrid Scene Composition system for Compose          ║ ░░░░░░░░█
  █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
+ █░░░░░░░░ ║    A native Android engine designed to turn Jetpack Compose UI into spatial    ║ ░░░░░░░░█
+ █░░░░░░░░ ║    elements of a living 3D scene, combining reactive 2D composition with       ║ ░░░░░░░░█
+ █░░░░░░░░ ║    real volumetric geometry, depth, motion and interaction.                    ║ ░░░░░░░░█
+ █░░░░░░░░ ║                                                                                ║ ░░░░░░░░█
  █░░░░░░░░ ║         - A hybrid 2D/3D scene compositor for Android.                         ║ ░░░░░░░░█
  █░░░░░░░░ ║         - Full Native Kotlin                                                   ║ ░░░░░░░░█
  █░░░░░░░░ ║         - Custom CPU-driven 3D volumetric renderer                             ║ ░░░░░░░░█
