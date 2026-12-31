@@ -2,63 +2,25 @@
 
 **Native Android Development · Kotlin · Graphics · Systems Engineering**
 
-Experienced Android software engineer with 10+ years of development experience, focused on native Android engineering, custom rendering and performance-oriented systems.
+Android software engineer with 10+ years of experience, focused on native development, custom rendering, and performance-oriented systems.
 
 My background spans multiple generations of Android, UI paradigms, programming languages and architectural approaches, providing a broad understanding of the Android ecosystem and its underlying systems.
 
 ---
 
-## Engineering Profile
+## Technical Stack
 
-| Area | Focus |
+| Domain | Technologies & Concepts |
 |:---|:---|
-| **Specialization** | Native Android, Custom Rendering, Core Systems |
-| **Architecture** | Clean Architecture, MVVM, Modularization, Dependency Injection |
-| **Engineering** | Asynchronous Pipelines, Performance Optimization, System Integration |
-| **Interests** | Graphics, Shaders, 3D Rendering, DSP, Systems Programming |
-
-## Core Stack & Technologies
-
-| Technology | Proficiency | Focus |
-|:---|:---:|:---|
-| **Android** | Advanced | Framework, Internals & Platform Development |
-| **Kotlin / Java** | Advanced | Native Development & Core Architecture |
-| **Jetpack Compose** | Advanced | Custom Rendering & UI Pipelines |
-| **AGSL & 3D** | Intermediate / Advanced | Shaders, Projections & Volumetric Rendering |
-| **Audio DSP** | Intermediate | Audio Buffers & Signal Processing |
-| **Python** | Intermediate | Scripting & OpenCV Vision |
-| **C / Bash / Others** | Intermediate | Low-Level Tooling & System Utilities |
-
-## Engineering Skills
-
-**Architecture & Design**
-- MVVM, Clean Architecture, Modularization, Dependency Injection
-- Separation of Concerns, Maintainability, Testability
-
-**Concurrency & Asynchronous Processing**
-- Kotlin Coroutines, Flow, Dispatchers
-- Concurrent Processing, Asynchronous Pipelines
-
-**Data & Persistence**
-- CRUD, Room, SQLite, DataStore, Serialization
-
-**Networking & Backend Integration**
-- REST APIs, Retrofit, Firebase, WebSockets
-
-**Media & Graphics**
-- Camera, Audio, DSP, Media3, Image Processing
-- AGSL, Custom Rendering, 2D / 3D Graphics
-
-**Connectivity & Platform**
-- Bluetooth, BLE, RFCOMM, USB
-- Sensors, Android Services, Google APIs
-
-**Build & Tooling**
-- Gradle, CI/CD, Automated Builds, Deployment
-- Git, Bash, Python, ADB
-
-**Testing**
-- Unit Testing, Instrumented Testing, UI Testing, Integration Testing
+| **Core & Languages** | Android (Framework, Internals & Platform Development), Kotlin, Java, Jetpack Compose, C, Python, Bash |
+| **Architecture & Design** | MVVM, Clean Architecture, Modularization, Dependency Injection, Separation of Concerns, Maintainability, Testability |
+| **Concurrency & Async** | Kotlin Coroutines, Flow, Dispatchers, Concurrent Processing, Asynchronous Pipelines |
+| **Data & Persistence** | CRUD, Room, SQLite, DataStore, Serialization |
+| **Networking & Backend** | REST APIs, Retrofit, Firebase, WebSockets |
+| **Media, Graphics & DSP** | AGSL, Shaders, Projections, Volumetric & Custom Rendering, 2D / 3D Graphics, Camera, Audio, Audio Buffers, Signal Processing, DSP, Media3, Image Processing, OpenCV Vision |
+| **Connectivity & Platform** | Bluetooth, BLE, RFCOMM, USB, Sensors, Android Services, Google APIs |
+| **Build, Tooling & Systems** | Gradle, CI/CD, Automated Builds, Deployment, Git, ADB, Low-Level Tooling, System Utilities, Scripting |
+| **Testing** | Unit Testing, Instrumented Testing, UI Testing, Integration Testing |
 
 ---
 
@@ -66,9 +28,7 @@ My background spans multiple generations of Android, UI paradigms, programming l
 
 ### VK3 | Volumetric UI & Hybrid Scene Composition
 
-A native Android engine designed to transform Jetpack Compose UI into spatial elements of a living 3D scene.
-
-VK3 combines reactive 2D composition with real volumetric geometry, depth, motion and interaction through a custom rendering pipeline.
+A native Android engine designed to transform Jetpack Compose UI into spatial elements of a living 3D scene. VK3 combines reactive 2D composition with real volumetric geometry, depth, motion and interaction through a custom rendering pipeline.
 
 **Core Features**
 
@@ -83,8 +43,10 @@ VK3 combines reactive 2D composition with real volumetric geometry, depth, motio
 
 ---
 
+
+
 ## Contact
 
-**Email:** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
+**Contact** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
 
 **GitHub:** [JumpingKeyCaps](https://github.com/JumpingKeyCaps)
