@@ -47,6 +47,6 @@ A native Android engine designed to transform Jetpack Compose UI into spatial el
 
 ## Contact
 
-**Email** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
+**E-mail:** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
 
 **GitHub:** [JumpingKeyCaps](https://github.com/JumpingKeyCaps)
