@@ -17,7 +17,7 @@ My background spans multiple generations of Android, UI paradigms, programming l
 | **Concurrency & Async** | Kotlin Coroutines, Flow, Dispatchers, Concurrent Processing, Asynchronous Pipelines |
 | **Data & Persistence** | CRUD, Room, SQLite, DataStore, Serialization |
 | **Networking & Backend** | REST APIs, Retrofit, Firebase, WebSockets |
-| **Media, Graphics & DSP** | AGSL, Shaders, Projections, Volumetric & Custom Rendering, 2D / 3D Graphics, Camera, Audio, Audio Buffers, Signal Processing, DSP, Media3, Image Processing, OpenCV Vision |
+| **Media, Graphics & DSP** | AGSL, Shaders, Projections, Volumetric & Custom Rendering, 2D / 3D Graphics, Camera, Audio, Audio Buffers, Signal Processing, DSP, Media3, Image Processing, Computer Vision |
 | **Connectivity & Platform** | Bluetooth, BLE, RFCOMM, USB, Sensors, Android Services, Google APIs |
 | **Build, Tooling & Systems** | Gradle, CI/CD, Automated Builds, Deployment, Git, ADB, Low-Level Tooling, System Utilities, Scripting |
 | **Testing** | Unit Testing, Instrumented Testing, UI Testing, Integration Testing |
@@ -47,6 +47,6 @@ A native Android engine designed to transform Jetpack Compose UI into spatial el
 
 ## Contact
 
-**Contact** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
+**Email** [Sam.meusa@gmail.com](mailto:Sam.meusa@gmail.com)
 
 **GitHub:** [JumpingKeyCaps](https://github.com/JumpingKeyCaps)
